@@ -25,4 +25,6 @@ You need:
 
 Open terminal and run:
 ```bash
-nano system_monitor.sh
+vim script.sh
+chmod +x script.sh
+./script.sh
