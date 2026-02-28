@@ -1,0 +1,39 @@
+==========================================
+     SYSTEM MONITORING SCRIPT
+==========================================
+Starting check at: Mon Dec 25 10:30:45 UTC 2023
+
+ℹ️  SYSTEM INFORMATION
+----------------------------------------
+Hostname: my-computer
+OS: Ubuntu 22.04 LTS
+Kernel: 5.15.0-91-generic
+Uptime: 2 hours, 15 minutes
+Current users: 1
+
+📁 CHECKING DISK SPACE
+----------------------------------------
+✅ /dev/sda1: 45% used (150GB available)
+
+💾 CHECKING MEMORY USAGE
+----------------------------------------
+Total Memory: 7863MB
+Used Memory:  3215MB
+Free Memory:  4648MB
+Usage:        41%
+✅ Memory usage is normal
+
+🖥️  CHECKING CPU USAGE
+----------------------------------------
+CPU Usage: 23.5%
+✅ CPU usage is normal
+
+📊 TOP PROCESSES
+----------------------------------------
+Top 5 processes by MEMORY usage:
+USER       PID      %CPU   %MEM   COMMAND
+ubuntu     2345     2.5    8.2    firefox
+root       1234     1.2    4.5    snapd
+
+==========================================
+✅ Monitoring completed successfully!
